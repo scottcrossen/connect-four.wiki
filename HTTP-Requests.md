@@ -2,6 +2,7 @@ All http requests will receive a response-body of the following form:
 
 ```
 {
+    session: "abcdefg", /* Required */
     board: [
              [0,1,0],
              [0],
@@ -13,8 +14,8 @@ All http requests will receive a response-body of the following form:
            ],
     turn: 0,
     player0: "Player name",
-    player1: "Player name",
-    session: "abcdefg"
+    player1: "Player name", /* You don't need to use these */
+    updated: Date
 }
 ```
 
