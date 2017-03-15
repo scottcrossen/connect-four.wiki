@@ -29,3 +29,4 @@ Http post requests can specify individual fields such as turn, player, session, 
           }
 }
 ```
+Http get requests should be of form /board?q=[session]
