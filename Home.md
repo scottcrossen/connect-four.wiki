@@ -17,7 +17,7 @@ All http requests will receive a response-body of the following form:
 }
 </code>
 Http post requests can specify individual fields such as turn, player, session, board. They MUST specify session in the request body. They can also add to a specific column via short-hand notation:
-
+<code>
 {
     session: "abcdefg",
     move: {
@@ -25,3 +25,4 @@ Http post requests can specify individual fields such as turn, player, session, 
             column: 7
           }
 }
+</code>
