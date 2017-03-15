@@ -3,7 +3,6 @@ All http requests will receive a response-body of the following form:
 <code>
 
 {
-
     board: [
 
              [0,1,0],
