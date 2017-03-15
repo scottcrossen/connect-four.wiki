@@ -20,7 +20,7 @@ All http requests will receive a response-body of the following form:
 
              []
 
-           ]
+           ],
 
     turn: 0,
 
